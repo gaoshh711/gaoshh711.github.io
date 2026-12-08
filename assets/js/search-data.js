@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Last updated October 11, 2026.",
+          description: "Last updated December 8, 2026.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -77,6 +77,12 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-tada-tada-tada-my-first-first-author-full-paper-scsimulator-an-exploratory-visual-analytics-framework-for-partner-selection-in-supply-chains-through-llm-driven-multi-agent-simulation-has-been-formally-accepted-by-iui-2026-huge-thanks-to-my-supervisor-prof-quan-and-all-co-authors-for-their-support-and-guidance-throughout-this-journey",
           title: ':tada: :tada: :tada: My first first-author full paper SCSimulator: An Exploratory Visual Analytics...',
+          description: "",
+          section: "News",},{id: "news-i-served-as-a-reviewer-for-the-acm-iui-poster-track-in-november-2026",
+          title: 'I served as a reviewer for the ACM IUI Poster Track in November...',
+          description: "",
+          section: "News",},{id: "news-tada-our-paper-genealink-reconstructing-marriages-in-genealogies-with-visual-analytics-coupling-gnn-link-prediction-and-multi-agent-negotiation-was-presented-as-a-short-paper-at-ieee-vis-2026",
+          title: ':tada: Our paper GeneaLink: Reconstructing Marriages in Genealogies with Visual Analytics Coupling GNN...',
           description: "",
           section: "News",},{id: "projects-divas-a-visual-analysis-system-for-vehicle-driver-profiles",
           title: 'DIVAS: A Visual Analysis System for Vehicle Driver Profiles',
