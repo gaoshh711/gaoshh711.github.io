@@ -6,7 +6,7 @@ nav: true
 nav_order: 5
 cv_pdf: /assets/pdf/CV.pdf
 cv_format: yaml
-description: Last updated October 11, 2026.
+description: Last updated December 8, 2026.
 toc:
   sidebar: left
 ---

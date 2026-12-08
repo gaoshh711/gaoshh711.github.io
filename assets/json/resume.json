@@ -103,6 +103,13 @@
   ],
   "publications": [
     {
+      "name": "GeneaLink: Reconstructing Marriages in Genealogies with Visual Analytics Coupling GNN Link Prediction and Multi-Agent Negotiation",
+      "publisher": "IEEE Visualization Conference (IEEE VIS), Short Papers",
+      "releaseDate": "2026",
+      "url": "https://www.ieeevis.org/year/2026/program/content/3ab25979-d321-4ba3-a7ed-0bf5072c3599/",
+      "summary": "Zhuoyang Bu, Junjie Xiong, Shenghan Gao, Haipeng Zhang, Quan Li."
+    },
+    {
       "name": "SCSimulator: An Exploratory Visual Analytics Framework for Partner Selection in Supply Chains through LLM-driven Multi-Agent Simulation",
       "publisher": "Proceedings of the 31st International Conference on Intelligent User Interfaces",
       "releaseDate": "2026",
@@ -187,6 +194,12 @@
     }
   ],
   "volunteer": [
+    {
+      "organization": "ACM IUI (Poster Track)",
+      "position": "Conference Reviewer",
+      "startDate": "2026-11",
+      "endDate": "2026-11"
+    },
     {
       "organization": "ACM CHI 2027",
       "position": "Conference Reviewer",
